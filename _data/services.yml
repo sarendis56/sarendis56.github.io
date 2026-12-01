@@ -8,5 +8,6 @@ main:
        {"title": "Reviewer, ACM The Web Conference (WWW)", "link": "https://www.thewebconf.org/"},
        {"title": "Reviewer, IEEE International Symposium on Circuits and Systems (ISCAS)", "link": "https://2027.ieee-iscas.org/"},
        {"title": "Reviewer, Elsevier Pattern Recognition (PR)", "link": "https://www.sciencedirect.com/journal/pattern-recognition"},
+       {"title": "Reviewer, IEEE Transactions on Very Large Scale Integration Systems (TVLSI)", "link": "https://ieee-cas.org/publication/tvlsi"},
      ]
   ]
