@@ -4,7 +4,7 @@
 <li>
   <div class="pub-row">
     <div class="col-sm-12" style="position: relative;padding-right: 15px;padding-left: 15px;">
-      <div class="title"><a href="{{ publication.pdf | default: publication.link }}">{{ publication.title }}</a></div>
+      <div class="title"><a href="{{ publication.link | default: publication.pdf }}">{{ publication.title }}</a></div>
       <div class="author">{{ publication.authors }}</div>
       <div class="periodical"><em>{{ publication.conference }}</em>
       {% if publication.conference_short %}

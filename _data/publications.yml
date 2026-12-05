@@ -128,14 +128,15 @@ main:
     link: https://arxiv.org/abs/2609.07276
     pdf: assets/docs/arxiv-2609.07276.pdf
     bibtex: |
-      @inproceedings{hua2027matryoshka,
+      @inproceedings{hua2027mhr,
         title={Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval},
         author={Peichun Hua and Yunming Xiao},
         booktitle={The 41st Annual AAAI Conference on Artificial Intelligence (AAAI)},
         year={2027},
         note={To appear}
       }
-    notes: Accepted and to appear.
+    notes: |
+      Accepted and to appear. Acceptance Rate: 545/42024 ≈ 13.2%.
 
   - title: "ChaosFormer: Hardware-Bound Edge Transformer Model Obfuscation for Intellectual Property Protection"
     id: chaosformer
@@ -146,7 +147,7 @@ main:
     code: https://github.com/sarendis56/ChaosFormer-IP-Protection
     show_on_homepage: true
     bibtex: |
-      @article{huaChaosFormer,
+      @article{hua2027chaosformer,
         author={Peichun Hua and Yue Zheng},
         title={ChaosFormer: Hardware-Bound Edge Transformer Model Obfuscation for Intellectual Property Protection},
         journal={ACM Transactions on Design Automation of Electronic Systems},
@@ -285,7 +286,7 @@ main:
     notes: |
       Accepted. Acceptance Rate: 19/43 ≈ 44%.
 
-  - title: "Behavioral Skill Reconstruction: Reconstructing Hidden Functionality from LLM Agent Skills"
+  - title: "Behavioral Skill Reconstruction: Cloning Hidden Functionality from LLM Agent Skills with SkillClone"
     id: skillclone
     source_pdf: https://arxiv.org/pdf/2608.04192
     authors: <strong>Peichun Hua</strong>, Haoxuan Xu, and Mengyuan Li
@@ -296,7 +297,7 @@ main:
     pdf: assets/docs/arxiv-2608.04192.pdf
     bibtex: |
       @article{hua2026skillclone,
-            title={Behavioral Skill Reconstruction: Reconstructing Hidden Functionality from LLM Agent Skills}, 
+            title={Behavioral Skill Reconstruction: Cloning Hidden Functionality from LLM Agent Skills with SkillClone},
             author={Peichun Hua and Haoxuan Xu and Mengyuan Li},
             journal={CoRR},
             volume={abs/2608.04192},

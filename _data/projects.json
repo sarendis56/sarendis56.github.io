@@ -697,7 +697,7 @@
   },
   "matryoshka-hash-representations": {
     "name": "Matryoshka Hash Representations",
-    "status": "arXiv preprint · 2026",
+    "status": "Accepted · AAAI 2027",
     "summary": "Matryoshka Hash Representations (MHR) compress each document to a short binary code for semantic search and retrieval-augmented generation (RAG). Dense retrieval stores one learned vector per document, and that storage dominates index cost at scale. MHR learns codes of 8, 16, and 32 bytes that are nested, so one stored code serves every length and a system can change its storage budget without re-encoding the corpus. At 32 bytes, a 96-fold reduction from a 3,072-byte float vector, MHR reaches 0.556 NDCG@10 on seven BEIR datasets against 0.524 for the best same-budget baseline.",
     "stats": [
       {
@@ -737,8 +737,8 @@
       "Peichun Hua",
       "Yunming Xiao"
     ],
-    "year": "2026",
-    "published_date": "2026/09/07",
+    "venue": "The 41st Annual AAAI Conference on Artificial Intelligence (AAAI)",
+    "year": "2027",
     "arxiv_id": "2609.07276",
     "figures": [
       {
@@ -1411,7 +1411,7 @@
     ]
   },
   "skillclone": {
-    "name": "Behavioral Skill Reconstruction / SKILLCLONE",
+    "name": "Behavioral Skill Reconstruction: Cloning Hidden Functionality from LLM Agent Skills with SkillClone",
     "status": "arXiv preprint · 2026",
     "summary": "This paper shows that a closed-source LLM agent skill can be cloned through ordinary use, even when its files stay hidden. An agent skill is a package of instructions, scripts, and data that an agent loads on demand, and providers may sell skills as services without releasing the package. The attack, SKILLCLONE, sends valid task requests, observes the answers, writes code that reproduces them, and repairs that code against the real skill. It recovers 18 of 21 mined skills above a trivial baseline on the strongest victim model, and a disclosure filter flags only 6.7% of its probes.",
     "stats": [

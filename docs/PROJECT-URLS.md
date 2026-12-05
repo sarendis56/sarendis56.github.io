@@ -9,7 +9,7 @@ Public addresses after deployment. This maintenance file is excluded from the pu
 - Enroll Once, Identify Everywhere: https://peichun.xyz/papers/event-driven-speaker-recognition/
 - Pointing the Way, Hiding the Destination: https://peichun.xyz/papers/private-dense-retrieval/
 - GPUWeaver: https://peichun.xyz/papers/gpuweaver/
-- Behavioral Skill Reconstruction / SKILLCLONE: https://peichun.xyz/papers/skillclone/
+- Behavioral Skill Reconstruction: Cloning Hidden Functionality from LLM Agent Skills with SkillClone: https://peichun.xyz/papers/skillclone/
 - Open-Set PUF Authentication: https://peichun.xyz/papers/open-set-puf-authentication/
 - Representational Contrastive Scoring: https://peichun.xyz/papers/representational-contrastive-scoring/
 - Hardware-Bound Transformer Protection: https://peichun.xyz/papers/puf-transformer-protection/
