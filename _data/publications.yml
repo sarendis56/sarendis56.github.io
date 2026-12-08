@@ -126,6 +126,7 @@ main:
     conference_short: AAAI
     conference: The 41st Annual AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.
     link: https://arxiv.org/abs/2609.07276
+    code: https://github.com/sarendis56/Matryoshka-Hash-AAAI
     pdf: assets/docs/arxiv-2609.07276.pdf
     bibtex: |
       @inproceedings{hua2027mhr,
@@ -241,6 +242,7 @@ main:
     conference: arXiv preprint 2026
     preprint: true
     link: https://arxiv.org/abs/2608.25735
+    code: https://github.com/sarendis56/Truffle
     pdf: assets/docs/arxiv-2608.25735.pdf
     bibtex: |
       @article{hua2026pointing,
