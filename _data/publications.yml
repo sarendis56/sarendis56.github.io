@@ -143,7 +143,8 @@ main:
     authors: <strong>Peichun Hua</strong> and Yue Zheng
     conference_short: TODAES
     conference: ACM Transactions on Design Automation of Electronic Systems (<strong>TODAES</strong>), 2027.
-    pdf: assets/docs/TODAES.pdf
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3872970
+    link: https://dl.acm.org/doi/10.1145/3872970
     code: https://github.com/sarendis56/ChaosFormer-IP-Protection
     show_on_homepage: true
     bibtex: |
@@ -151,10 +152,14 @@ main:
         author={Peichun Hua and Yue Zheng},
         title={ChaosFormer: Hardware-Bound Edge Transformer Model Obfuscation for Intellectual Property Protection},
         journal={ACM Transactions on Design Automation of Electronic Systems},
-        note={Accepted for publication}
+        year={2027},
+        publisher={Association for Computing Machinery (ACM)},
+        issn={1557-7309},
+        url={https://doi.org/10.1145/3872970},
+        doi={10.1145/3872970}
       }
     notes: |
-      Accepted and to appear in the next issue.
+      Published online on December 7, 2026. To appear in a 2027 issue.
 
   - title: "Semantics Delivery Network: Rethinking Web Retrieval Infrastructure for LLM Agents"
     id: semantics-delivery-network
