@@ -148,7 +148,7 @@ main:
         eprint       = {2608.25735}
       }
     notes: |
-      Accepted and to appear. Acceptance Rate: 251/2,328 ≈ 10.8%.
+      Accepted and to appear. Acceptance Rate: 251/2328 ≈ 10.8%.
 
   - title: "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval"
     id: matryoshka-hash-representations
@@ -168,7 +168,7 @@ main:
         note={To appear}
       }
     notes: |
-      Accepted and to appear. Acceptance Rate: 545/42024 ≈ 13.2%.
+      Accepted and to appear. Acceptance Rate: 5545/42024 ≈ 13.2%.
 
   - title: "ChaosFormer: Hardware-Bound Edge Transformer Model Obfuscation for Intellectual Property Protection"
     id: chaosformer
