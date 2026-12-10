@@ -338,6 +338,8 @@ main:
         year={2026},
         organization={IEEE}
       }
+    Notes: |
+      Accepted. Acceptance Rate: 2449/~4957 ≈ 49.4%.
 
   - title: "Rethinking Jailbreak Detection of Large Vision Language Models with Representational Contrastive Scoring"
     id: representational-contrastive-scoring
