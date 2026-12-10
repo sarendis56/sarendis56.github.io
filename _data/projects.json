@@ -1104,7 +1104,7 @@
   },
   "private-dense-retrieval": {
     "name": "Pointing the Way, Hiding the Destination",
-    "status": "arXiv preprint · 2026",
+    "status": "Accepted · USENIX Security 2027",
     "summary": "This paper builds private retrieval for a provider-held corpus: a user queries a valuable document collection, the provider learns little about the query or which documents the user selects, and the user receives only the documents it is authorized to get. A learned binary filter shrinks the cryptographic work to a short candidate list. With 200 to 500 candidates, retrieval quality closely matches a scan of the full corpus on five datasets of 25 thousand to 5.4 million documents, and on a 2.68 million passage corpus the protocol adds 0.73 seconds, 10%, to a retrieval-augmented generation (RAG) pipeline.",
     "stats": [
       {
@@ -1152,8 +1152,8 @@
       "Mingyu Li",
       "Yunming Xiao"
     ],
-    "year": "2026",
-    "published_date": "2026/08/26",
+    "venue": "The 36th USENIX Security Symposium (USENIX Security)",
+    "year": "2027",
     "arxiv_id": "2608.25735",
     "figures": [
       {
