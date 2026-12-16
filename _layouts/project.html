@@ -21,6 +21,7 @@
   {% for author in project.authors %}<meta name="citation_author" content="{{ author | escape }}">
   {% endfor %}{% if project.published_date or project.year %}<meta name="citation_publication_date" content="{{ project.published_date | default: project.year }}">{% endif %}
   <meta name="citation_pdf_url" content="{{ pdf_url }}">
+  {% if project.journal %}<meta name="citation_journal_title" content="{{ project.journal | escape }}">{% endif %}
   {% if project.venue %}<meta name="citation_conference_title" content="{{ project.venue | escape }}">{% endif %}
   {% if project.doi %}<meta name="citation_doi" content="{{ project.doi | escape }}">{% endif %}
   {% if project.arxiv_id %}<meta name="citation_arxiv_id" content="{{ project.arxiv_id }}">{% endif %}
@@ -57,8 +58,10 @@
         {% if project.co_first_authors %}<p class="contribution-note">* Equal contribution.</p>{% endif %}
         <div class="resources" aria-label="Paper resources">
           <a class="primary" href="{{ pdf_url }}">Read paper (PDF)</a>
-          {% if publication.link %}<a href="{{ publication.link | escape }}">{% if project.arxiv_id %}arXiv record{% else %}Publication record{% endif %}</a>{% endif %}
-          {% if publication.source_pdf %}<a href="{{ publication.source_pdf | escape }}">arXiv PDF</a>{% endif %}
+          {% if publication.link %}<a href="{{ publication.link | escape }}">{% if publication.link contains "arxiv.org/abs/" %}arXiv record{% else %}Publication record{% endif %}</a>{% endif %}
+          {% if publication.website %}<a href="{{ publication.website | escape }}">Website</a>{% endif %}
+          {% if publication.paper_list %}<a href="{{ publication.paper_list | escape }}">Paper list</a>{% endif %}
+          {% if publication.source_pdf and publication.source_pdf != publication.pdf %}<a href="{{ publication.source_pdf | escape }}">arXiv PDF</a>{% endif %}
           {% if publication.code %}<a href="{{ publication.code | escape }}">Code</a>{% endif %}
           {% if publication.demo %}<a href="{{ publication.demo | relative_url }}">Interactive demo</a>{% endif %}
           {% if publication.slides %}<a href="{{ publication.slides | absolute_url }}">Slides</a>{% endif %}
@@ -100,9 +103,11 @@
       <section aria-labelledby="limitations"><h2 id="limitations">{{ project.limitations_title | default: 'Limitations' }}</h2>{% for paragraph in project.limitations %}<p>{% include project-text.html text=paragraph references=project.references %}</p>{% endfor %}</section>
       <ul class="topics" aria-label="Research topics">{% for topic in project.topics %}<li>{{ topic | escape }}</li>{% endfor %}</ul>
       <section aria-labelledby="citation"><h2 id="citation">{% if project.related_publications %}Full paper citation{% else %}Citation{% endif %}</h2><pre><code>{{ publication.bibtex | escape }}</code></pre></section>
+      {% if project.references.size > 0 %}
       <section aria-labelledby="references"><h2 id="references">References</h2>
         <ol class="references">{% for ref in project.references %}<li id="ref-{{ forloop.index }}">{{ ref.authors | escape }} {{ ref.title | escape }}. {{ ref.venue | escape }}, {{ ref.year }}. <a href="{{ ref.url | escape }}" rel="noopener">{{ ref.url | remove: 'https://' | escape }}</a></li>{% endfor %}</ol>
       </section>
+      {% endif %}
     </article>
     <footer><a href="{{ '/' | relative_url }}">{{ site.title }} · Academic homepage</a></footer>
   </main>

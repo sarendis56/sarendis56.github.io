@@ -20,6 +20,10 @@
         <a href="{{ publication.link }}" class="btn btn-sm z-depth-0" role="button" target="_blank"
           style="font-size:12px;">Link</a>
         {% endif %}
+        {% if publication.paper_list %}
+        <a href="{{ publication.paper_list }}" class="btn btn-sm z-depth-0" role="button" target="_blank"
+          style="font-size:12px;">Paper list</a>
+        {% endif %}
         {% if publication.code %}
         <a href="{{ publication.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank"
           style="font-size:12px;">Code</a>
@@ -47,6 +51,10 @@
         {% if publication.bibtex %}
         <a href="#" onclick="event.preventDefault(); copyBibtex('{{ publication.title | slugify }}-bibtex', this); return false;" class="btn btn-sm z-depth-0" role="button"
           style="font-size:12px;">Bib</a>
+        {% endif %}
+        {% if publication.website %}
+        <a href="{{ publication.website }}" class="btn btn-sm z-depth-0" role="button" target="_blank"
+          style="font-size:12px;">Website</a>
         {% endif %}
         {% if publication.others %}
         {{ publication.others }}

@@ -29,17 +29,17 @@
   },
   {
     "path": "/assets/docs/HotNets26.pdf",
-    "source": "https://arxiv.org/pdf/2609.22486",
+    "source": "https://arxiv.org/pdf/2609.22486v2",
     "arxiv_id": "2609.22486",
-    "downloaded": "2026-10-03",
-    "sha256": "539b7aad597e5c66a587e5646a1afcfeb394355dbf453a23a233c97e3fdb4a60"
+    "downloaded": "2026-10-22",
+    "sha256": "ec68b43815e9a8c5555b3c78574e88e3054e7912ea2216bd53c3966f1da27069"
   },
   {
     "path": "/assets/docs/arxiv-2609.07276.pdf",
-    "source": "https://arxiv.org/pdf/2609.07276",
+    "source": "https://arxiv.org/pdf/2609.07276v3",
     "arxiv_id": "2609.07276",
-    "downloaded": "2026-09-14",
-    "sha256": "86945015a43486100ab16671711d52ceab064ebf157ef3b40736b24485c4076d"
+    "downloaded": "2026-12-11",
+    "sha256": "a301bf06bf841b51cc7077d734e7ae24a6e614c4a8aa4187ccb795201215a51b"
   },
   {
     "path": "/assets/docs/arxiv-2609.03376.pdf",
@@ -50,10 +50,10 @@
   },
   {
     "path": "/assets/docs/arxiv-2608.25735.pdf",
-    "source": "https://arxiv.org/pdf/2608.25735v3",
+    "source": "https://arxiv.org/pdf/2608.25735v4",
     "arxiv_id": "2608.25735",
-    "downloaded": "2026-12-05",
-    "sha256": "0f39cc7a4ed50c91aa439dffb93362f3def23564a7353135196519170a4e36fa"
+    "downloaded": "2026-12-11",
+    "sha256": "4565857857851d7655b929c918efb741ff9e7be1e61a108175d684c0086e5d10"
   },
   {
     "path": "/assets/docs/arxiv-2608.04192.pdf",
@@ -61,12 +61,5 @@
     "arxiv_id": "2608.04192",
     "downloaded": "2026-12-05",
     "sha256": "45a9f6421bd1e6ea361f000fbf91bee98cee59b15b94437be4a4889596383f3f"
-  },
-  {
-    "path": "/assets/docs/arxiv-2605.07340.pdf",
-    "source": "https://arxiv.org/pdf/2605.07340",
-    "arxiv_id": "2605.07340",
-    "downloaded": "2026-09-14",
-    "sha256": "2f548c797e8046dda0f1620322320629f89c94f1f453c33a46bf78bf0507e89e"
   }
 ]

@@ -1,4 +1,47 @@
 main:
+  - title: "Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges"
+    id: form-bias
+    authors: <strong>Peichun Hua</strong>
+    conference_short: FrontierIR
+    conference: AAAI 2027 Workshop on New Frontiers in Information Retrieval <strong>(FrontierIR)</strong>, 2027.
+    link: https://arxiv.org/abs/2612.24877
+    pdf: https://arxiv.org/pdf/2612.24877
+    paper_list: https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG
+    bibtex: |
+      @inproceedings{hua2027formbias,
+        title={Form Bias in Information Retrieval and {RAG}: Preferences, Mechanisms, Mitigations, and Challenges},
+        author={Peichun Hua},
+        booktitle={AAAI 2027 Workshop on New Frontiers in Information Retrieval (FrontierIR)},
+        year={2027},
+        url={https://arxiv.org/abs/2612.24877},
+        eprinttype={arXiv},
+        eprint={2612.24877},
+        primaryClass={cs.IR}
+      }
+
+  - title: "ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection"
+    id: elma
+    authors: Junguang Yao, <strong>Peichun Hua</strong>, and Xiaolong Wu
+    conference_short: arXiv
+    conference: arXiv preprint, 2026.
+    preprint: true
+    link: https://arxiv.org/abs/2612.21950
+    pdf: https://arxiv.org/pdf/2612.21950
+    code: https://github.com/JiuZeongit/ELMA
+    bibtex: |
+      @article{yao2026elma,
+        title="{ELMA}: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection",
+        author={Junguang Yao and Peichun Hua and Xiaolong Wu},
+        journal={CoRR},
+        volume={abs/2612.21950},
+        year={2026},
+        url={https://arxiv.org/abs/2612.21950},
+        doi={10.48550/arXiv.2612.21950},
+        eprinttype={arXiv},
+        eprint={2612.21950},
+        primaryClass={cs.CV}
+      }
+
   - title: "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments"
     id: webharbor
     source_pdf: https://arxiv.org/pdf/2611.03634
@@ -9,7 +52,7 @@ main:
     link: https://arxiv.org/abs/2611.03634
     pdf: https://arxiv.org/pdf/2611.03634
     code: https://github.com/aiming-lab/WebHarbor
-    others: <a href="https://aiming-lab.github.io/WebHarbor/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a>
+    website: https://aiming-lab.github.io/WebHarbor/
     bibtex: |
       @article{wang2026webharbor,
         title={WebHarbor: Docking Real Websites for Evolving GUI Agent Environments},

@@ -1,7 +1,282 @@
 {
+  "form-bias": {
+    "name": "Form Bias in Information Retrieval and RAG",
+    "arxiv_id": "2612.24877",
+    "summary": "Two passages can contain the same answer and still rank differently. This survey examines how wording, length, formatting, and evidence placement affect which sources a search engine shows and a retrieval-augmented generator cites.",
+    "stats": [
+      {
+        "value": "2",
+        "label": "Ways to measure preference, by comparing paired documents or tracking exposure across a ranked list."
+      },
+      {
+        "value": "4",
+        "label": "Outcomes compared across studies, from source exposure and ranking quality to citations and answer accuracy."
+      }
+    ],
+    "method": [
+      "We group studies by what the researchers changed, which stage of the system responded, and what they measured. For instance, changing an author label while keeping the text fixed isolates a different effect from rewriting the entire passage with a language model."
+    ],
+    "figures": [
+      {
+        "src": "/assets/img/projects/form-bias/overview.png",
+        "width": 1092,
+        "height": 360,
+        "alt": "Pipeline from corpus and document encoding to retrieval and reranking, with examples of form signals at each stage.",
+        "caption": "Length and wording can affect how a document is encoded. List position can affect how a reranker scores it.",
+        "source_url": "https://arxiv.org/pdf/2612.24877#page=3",
+        "source_label": "Figure 1"
+      }
+    ],
+    "results": [
+      "A change in source visibility can leave answer accuracy unchanged. If two passages support the same answer, a generator can switch which one it cites while still answering correctly. Tracking citations alongside accuracy makes that shift visible."
+    ],
+    "tables": [
+      {
+        "caption": "Examples of controlled comparisons in the survey",
+        "columns": [
+          "Signal",
+          "What changes"
+        ],
+        "rows": [
+          [
+            "Source label",
+            "Vary the named author or outlet while keeping the text fixed."
+          ],
+          [
+            "Length",
+            "Add or remove text around the evidence."
+          ],
+          [
+            "Evidence position",
+            "Move the same evidence within a document."
+          ]
+        ],
+        "source_url": "https://arxiv.org/pdf/2612.24877",
+        "source_label": "Table 1"
+      }
+    ],
+    "limitations": [
+      "An LLM rewrite can change length, fluency, and style together. Which of these changes explains a ranking shift, and how do those preferences evolve when retrievers train on increasingly synthetic collections?"
+    ],
+    "topics": [
+      "Information retrieval",
+      "RAG",
+      "Ranking bias"
+    ],
+    "status": "Accepted · AAAI 2027 Workshop · FrontierIR",
+    "authors": [
+      "Peichun Hua"
+    ],
+    "year": "2027",
+    "venue": "AAAI 2027 Workshop on New Frontiers in Information Retrieval (FrontierIR)",
+    "limitations_title": "Open Questions"
+  },
+  "elma": {
+    "name": "ELMA",
+    "arxiv_id": "2612.21950",
+    "summary": "ELMA verifies a speaker from lip motion recorded by an event camera. It compares a new recording with three enrollment samples and checks for signs that someone replayed a video on a screen.",
+    "stats": [
+      {
+        "value": "1.11%",
+        "label": "Mean equal error rate on DVSpeaker when enrollment and test conditions matched."
+      },
+      {
+        "value": "8.33%",
+        "label": "Mean equal error rate when viewpoint or lighting differed."
+      }
+    ],
+    "method": [
+      "The encoder combines fast and slow changes in lip motion into a speaker representation. The replay detector, EPC-PAD, checks the timing of brightness increases and decreases in the original event stream independently of the speaker match."
+    ],
+    "figures": [
+      {
+        "src": "/assets/img/projects/elma/overview.png",
+        "width": 1260,
+        "height": 882,
+        "alt": "ELMA encodes lip motion at two time scales and checks the original events separately for display replay.",
+        "caption": "The speaker verifier compares motion patterns. A separate detector checks for brightness changes caused by a display.",
+        "source_url": "https://arxiv.org/pdf/2612.21950#page=5",
+        "source_label": "Figure 1"
+      }
+    ],
+    "results": [
+      "At the equal error threshold fixed using genuine recordings and comparisons between different speakers, ELMA accepted four of 500 physical replays. EPC-PAD rejected all four. None of the 1,500 deepfake probes passed the identity check."
+    ],
+    "tables": [
+      {
+        "caption": "Identity matches before replay detection at the equal error threshold",
+        "columns": [
+          "Probe type",
+          "Tested",
+          "Accepted"
+        ],
+        "rows": [
+          [
+            "Deepfake",
+            "1,500",
+            "0"
+          ],
+          [
+            "Physical replay",
+            "500",
+            "4"
+          ]
+        ],
+        "source_url": "https://arxiv.org/pdf/2612.21950",
+        "source_label": "Tables VII and VIII"
+      }
+    ],
+    "limitations": [
+      "The physical replay test used five identities and a 120 Hz display. Other displays may produce different brightness patterns."
+    ],
+    "topics": [
+      "Event cameras",
+      "Speaker verification",
+      "Replay detection"
+    ],
+    "authors": [
+      "Junguang Yao",
+      "Peichun Hua",
+      "Xiaolong Wu"
+    ],
+    "status": "arXiv preprint · 2026",
+    "year": "2026",
+    "published_date": "2026/12/14"
+  },
+  "webharbor": {
+    "name": "WebHarbor",
+    "arxiv_id": "2611.03634",
+    "summary": "WebHarbor recreates websites in resettable environments so researchers can test web agents on the same tasks repeatedly. Agents can sign in, manage accounts, and make bookings without changing live services.",
+    "stats": [
+      {
+        "value": "153",
+        "label": "Website environments that run in containers."
+      },
+      {
+        "value": "3,518",
+        "label": "Tasks across the full collection."
+      }
+    ],
+    "method": [
+      "Contributors define tasks and use coding agents to implement the workflows they require. Human reviewers compare the interfaces with the original sites and check that each task can be completed."
+    ],
+    "figures": [
+      {
+        "src": "/assets/img/projects/webharbor/overview.png",
+        "width": 1104,
+        "height": 798,
+        "alt": "Four implementations of an Amazon storefront showing differences in layout, imagery, and product listings.",
+        "caption": "The same storefront reconstructed in four web agent environments.",
+        "source_url": "https://arxiv.org/pdf/2611.03634#page=2",
+        "source_label": "Figure 1"
+      }
+    ],
+    "results": [
+      "The team reserved 30 websites for testing generalization to unseen sites. A separate audit classified tasks by the actions they require. A single task can require both signing in and making a persistent change."
+    ],
+    "tables": [
+      {
+        "caption": "Overlapping task properties in the model-based audit",
+        "columns": [
+          "Property",
+          "Tasks",
+          "Share"
+        ],
+        "rows": [
+          [
+            "Requires authentication",
+            "1,117",
+            "31.8%"
+          ],
+          [
+            "Changes persistent state",
+            "1,253",
+            "35.6%"
+          ],
+          [
+            "Requires cross-page reasoning",
+            "1,888",
+            "53.7%"
+          ]
+        ],
+        "source_url": "https://arxiv.org/pdf/2611.03634",
+        "source_label": "Table 2"
+      }
+    ],
+    "limitations": [
+      "Each environment covers the workflows contributors implemented and reviewed. Features outside those workflows may behave differently on a live site."
+    ],
+    "topics": [
+      "Web agents",
+      "Reinforcement learning",
+      "Benchmarking"
+    ],
+    "authors": [
+      "Zhaoyang Wang",
+      "Qianhui Wu",
+      "Boyu Gou",
+      "Demi Wang",
+      "Jiacheng Zhang",
+      "Peichun Hua",
+      "Qize Li",
+      "Shi Qiu",
+      "Yifan Jiang",
+      "Yifan Zhang",
+      "Zexu Jin",
+      "Baolin Peng",
+      "Bolin Shen",
+      "Chetan Bansal",
+      "Dehan Kong",
+      "Deren Lei",
+      "Dongshen Peng",
+      "Fengqing Jiang",
+      "Hao Cheng",
+      "Haoqing Wang",
+      "Jiaming Shan",
+      "Jicheng Wang",
+      "Jingguang Zhou",
+      "Jixuan He",
+      "Kaide Zeng",
+      "Kangyu Zhu",
+      "Lama Moukheiber",
+      "Mufan Qiu",
+      "Peng Xia",
+      "Qihan Sun",
+      "Qingwei Lin",
+      "Qiushi Sun",
+      "Ruichen Zhang",
+      "Shuqing Luo",
+      "Si Qin",
+      "Sicheng Fan",
+      "Tao Xiong",
+      "Wenlin Yao",
+      "Xinyu Zhang",
+      "Xinyue Zeng",
+      "Xuanrui Li",
+      "Xuchao Zhang",
+      "Yian Wang",
+      "Yichao Liu",
+      "Yiming Liang",
+      "Yiyang Zhou",
+      "Yizhu Jiao",
+      "Yuetai Li",
+      "Yurun Chen",
+      "Yuxuan Zhang",
+      "Zheyuan Yang",
+      "Zhiyuan Yao",
+      "Zhongyang Li",
+      "Zihao Li",
+      "Zili Wang",
+      "Jianfeng Gao",
+      "Huaxiu Yao"
+    ],
+    "status": "arXiv preprint · 2026",
+    "year": "2026",
+    "published_date": "2026/11/02"
+  },
   "chaosformer": {
     "name": "ChaosFormer",
-    "status": "Accepted · ACM TODAES",
+    "status": "Accepted · ACM TODAES 2027",
     "authors": [
       "Peichun Hua",
       "Yue Zheng"
@@ -80,7 +355,10 @@
         "year": 2017,
         "url": "https://arxiv.org/abs/1706.03762"
       }
-    ]
+    ],
+    "year": "2027",
+    "journal": "ACM Transactions on Design Automation of Electronic Systems",
+    "doi": "10.1145/3872970"
   },
   "tessera": {
     "name": "Tessera",
@@ -142,6 +420,35 @@
         "caption": "Tessera rebuilds retrieved pages into structure-completed units and packs them into the last evidence slot at the same budget.",
         "source_url": "/assets/docs/arxiv-2610.37080.pdf#page=4",
         "source_label": "Figure 3 in the paper"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "Pooled accuracy across 7,851 questions with Qwen3.5-4B at a fixed evidence budget.",
+        "columns": [
+          "Pipeline",
+          "Top three results",
+          "With Tessera"
+        ],
+        "rows": [
+          [
+            "Hybrid text + BGE",
+            "70.7%",
+            "75.7%"
+          ],
+          [
+            "PixelRAG text + BGE",
+            "67.7%",
+            "73.9%"
+          ],
+          [
+            "PixelRAG screenshot + VL",
+            "69.6%",
+            "75.2%"
+          ]
+        ],
+        "source_url": "/assets/docs/arxiv-2610.37080.pdf#page=7",
+        "source_label": "Table 3 in the paper"
       }
     ],
     "references": [
@@ -273,6 +580,40 @@
         "caption": "Split MLLM inference with defenses at the input, the model, and the embedding, and an attacker probe on the transmitted features.",
         "source_url": "/assets/docs/arxiv-2610.32079.pdf#page=2",
         "source_label": "Figure 1 in the paper"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "Median device latency over 100 runs by split layer on an 11 GiB GPU.",
+        "columns": [
+          "Split layer",
+          "LLaVA-1.5-7B",
+          "Qwen2.5-VL-3B"
+        ],
+        "rows": [
+          [
+            "5",
+            "35.6 ms",
+            "47.0 ms"
+          ],
+          [
+            "15",
+            "71.8 ms",
+            "61.5 ms"
+          ],
+          [
+            "25",
+            "Out of memory",
+            "73.7 ms"
+          ],
+          [
+            "Last",
+            "Out of memory",
+            "89.7 ms"
+          ]
+        ],
+        "source_url": "/assets/docs/arxiv-2610.32079.pdf#page=3",
+        "source_label": "Table II in the paper"
       }
     ],
     "references": [
@@ -693,7 +1034,8 @@
         "year": "2024",
         "url": "https://arxiv.org/abs/2406.04744"
       }
-    ]
+    ],
+    "doi": "10.1145/3847290.3859940"
   },
   "matryoshka-hash-representations": {
     "name": "Matryoshka Hash Representations",
@@ -1599,7 +1941,6 @@
       "Yue Zheng"
     ],
     "year": "2026",
-    "published_date": "2026/05/08",
     "arxiv_id": "2605.07340",
     "venue": "IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026.",
     "figures": [
@@ -1609,7 +1950,7 @@
         "height": 624,
         "alt": "Open-set PUF authentication diagram showing enrollment, encrypted PUF responses, a Bloom filter for replay detection, and a classifier that identifies enrolled devices or rejects unknown ones.",
         "caption": "Enrollment and authentication combine PUF response classification, replay detection, and rejection of unknown devices.",
-        "source_url": "/assets/docs/arxiv-2605.07340.pdf#page=4",
+        "source_url": "https://arxiv.org/pdf/2605.07340#page=4",
         "source_label": "Figure 2 in the paper"
       }
     ],
@@ -1654,7 +1995,7 @@
           ]
         ],
         "note": "Proposed-method columns from Table II. The heterogeneous fleet contains 20 Arbiter and 25 SRAM PUFs. Noisy DRAM measurements cover 20–50°C and supply voltages of 1.5 V and 1.27 V. Closed-set accuracy measures identification among enrolled devices; false acceptance and rejection measure open-set authentication errors.",
-        "source_url": "/assets/docs/arxiv-2605.07340.pdf#page=7",
+        "source_url": "https://arxiv.org/pdf/2605.07340#page=7",
         "source_label": "Table II in the paper"
       }
     ],
@@ -1687,7 +2028,8 @@
         "year": "1970",
         "url": "https://doi.org/10.1145/362686.362692"
       }
-    ]
+    ],
+    "doi": "10.1109/SMC63593.2026.11788351"
   },
   "representational-contrastive-scoring": {
     "name": "Representational Contrastive Scoring",
@@ -1736,7 +2078,6 @@
       "Ning Zhang"
     ],
     "year": "2026",
-    "published_date": "2025/12/12",
     "venue": "The 64th Annual Meeting of the Association for Computational Linguistics (ACL), 2026.",
     "figures": [
       {

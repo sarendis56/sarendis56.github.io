@@ -50,7 +50,7 @@ class Document(HTMLParser):
 home = Document((built / 'index.html').read_text())
 base = home.canonical.rstrip('/')
 check(base == 'https://peichun.xyz', 'Homepage canonical must use peichun.xyz')
-check(not any('/papers/' in x for x in home.links), 'Project pages leaked into homepage navigation')
+check(not any(re.fullmatch(r'/papers/[^/]+/?', urlsplit(x).path) for x in home.links), 'Project pages leaked into homepage navigation')
 robots_text = (built / 'robots.txt').read_text()
 check('{{' not in robots_text and '{%' not in robots_text, 'Unrendered robots.txt')
 robots = RobotFileParser()
