@@ -45,7 +45,7 @@ main:
   - title: "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments"
     id: webharbor
     source_pdf: https://arxiv.org/pdf/2611.03634
-    authors: Zhaoyang Wang, Qianhui Wu, Boyu Gou, Demi Wang, Jiacheng Zhang, <strong>Peichun Hua</strong> (Core Contributor), Qize Li, Shi Qiu, Yifan Jiang, Yifan Zhang, Zexu Jin, and 46 others
+    authors: Zhaoyang Wang, Qianhui Wu, Boyu Gou, Demi Wang, Jiacheng Zhang, <strong>Peichun Hua</strong> (Core Contributor), Qize Li, Shi Qiu, Yifan Jiang, Yifan Zhang, Zexu Jin, …, Zihao Li, Zili Wang, Jianfeng Gao, Huaxiu Yao
     conference_short: arXiv
     conference: arXiv preprint, 2026.
     preprint: true
