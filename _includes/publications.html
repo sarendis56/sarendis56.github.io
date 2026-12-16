@@ -4,16 +4,31 @@
 <div class="sh-prompt" aria-hidden="true" data-nosnippet>ls -lt publications/</div>
 
 <div class="publications">
-  <details class="preprints">
-    <summary>Preprints</summary>
-    <ol class="bibliography">
-      {% for publication in site.data.publications.main %}
+  {% assign preprint_count = 0 %}
+  {% capture preprint_entries %}
+    {% for publication in site.data.publications.main %}
       {% if publication.preprint %}
-      {% include publication-entry.html publication=publication %}
+        {% capture entry %}{% include publication-entry.html publication=publication %}{% endcapture %}
+        {% assign entry = entry | strip %}
+        {% unless entry == empty %}
+          {% assign preprint_count = preprint_count | plus: 1 %}
+          {{ entry }}
+        {% endunless %}
       {% endif %}
-      {% endfor %}
-    </ol>
+    {% endfor %}
+  {% endcapture %}
+  {% if preprint_count > 0 %}
+  <details class="preprints">
+    <summary>
+      <span><span class="marker" aria-hidden="true"></span> Preprints ({{ preprint_count }})</span>
+      <span class="action" aria-hidden="true">
+        <span class="expand"><span class="hint">Click to </span>expand ▾</span>
+        <span class="collapse"><span class="hint">Click to </span>collapse ▴</span>
+      </span>
+    </summary>
+    <ol class="bibliography">{{ preprint_entries }}</ol>
   </details>
+  {% endif %}
 
   <h3>Accepted / Published</h3>
   <ol class="bibliography">
